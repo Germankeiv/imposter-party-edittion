@@ -1,35 +1,29 @@
-# Imposter Party Edition
+# Party Arcade
 
-A polished, browser-based secret-word party game. No Python install, download, account, or backend required.
+A free, browser-based collection of four independently created party games. No app install, account, backend, or downloads required.
 
 ## Play online
 
-Open **[Imposter Party Edition](https://germankeiv.github.io/imposter-party-edittion/)** after GitHub Pages is enabled for this repository.
+Once GitHub Pages is enabled for this repository, visit:
+https://germankeiv.github.io/imposter-party-edittion/
 
-To enable GitHub Pages:
-1. Open the repository's **Settings**.
-2. Select **Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select **main** and **/(root)**, then save.
-5. Wait for GitHub Pages to publish the site.
+Enable Pages under **Settings → Pages → Deploy from a branch**, then select **main** and **/(root)**.
 
-## Features
+## Games
 
-- Three-step setup: players, word category, and game mode
-- 3–12 players with custom names and 1–3 imposters
-- Six word categories plus optional custom words
-- Six modes: Classic, Double Trouble, Speed Round, One-Word Clues, No Repeats, and Chaos Mode
-- Optional imposter category hints, discussion timer, tie revote, and shuffled player order
-- Private pass-the-phone role reveals
-- Secret voting, vote tally, and end-of-round reveal
-- Responsive design, fullscreen control, animated start button, and built-in Terms of Service
+- **Who's the Imposter?** — private secret-word roles, category choices, game modes, group discussion, and a direct imposter reveal. The group votes aloud; the site does not collect votes.
+- **Charades Rush** — random acting prompts, a 60-second round timer, and a simple team score.
+- **Most Likely To** — lighthearted group prompts for everyone to answer together.
+- **This or That** — quick two-choice questions with optional on-screen vote tally.
+
+Every game has its own fullscreen control and a link back to the lobby. Terms of Service and the 2026 copyright notice are available from the lobby and each game page.
 
 ## Run locally
 
-Download the repository and open `index.html` in a modern browser.
+Download the repository and open index.html in a modern browser. Keep the HTML files together in the same folder so the game links work.
 
-## Terms and attribution
+## Independent creation
 
-This is an independently created implementation inspired by the general secret-word and social-deduction party-game genre. It is not affiliated with or endorsed by Imposter.app or any other third-party service. See the **Terms of Service** link on the site for the short usage and copyright notice.
+The site code, interface, prompts, and written materials were created independently for Party Arcade, drawing inspiration from general party-game formats. No third-party game code, artwork, logos, branding, or proprietary prompt collections are intentionally reproduced. The project is not affiliated with any third-party game or publisher.
 
-© 2026 Imposter Party Edition.
+© 2026 Party Arcade.
