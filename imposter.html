@@ -265,7 +265,7 @@ function playMusic(nextMode,force=false){if(prefs.music===0){stopMusic();return}
  document.addEventListener("keydown",e=>{if(["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"," ","w","a","s","d","z","c","Enter"].includes(e.key)&&!e.repeat){const n=performance.now();if(n-lastSfx>70){effect("move");lastSfx=n}}},true);
  window.addEventListener("game:sound",e=>effect(e.detail||"tap"));
  window.addEventListener("pagehide",stopMusic);
- if(LOBBY)now.textContent="100 LOBBY TRACKS · 10 GENRES · SHUFFLE ENABLED";else now.textContent="10 ORIGINAL "+(gameProfiles[PAGE]?.genre||"GAME")+" TRACKS FOR "+(gameNames[PAGE]||"THIS GAME");
+ if(LOBBY)now.textContent="10 CHRISTMAS INSTRUMENTALS · SHUFFLE ENABLED";else now.textContent="12 CHRISTMAS INSTRUMENTALS · SHUFFLE ENABLED";
 })();
 </script>
 </body>
