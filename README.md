@@ -1,6 +1,6 @@
 # Party Arcade
 
-A free, browser-based collection of four independently created party games. No app install, account, backend, or downloads required.
+A free, browser-based collection of four independently created party games with original synthesized lobby/game music and sound effects. No app install, account, backend, or downloads required.
 
 ## Play online
 
@@ -26,7 +26,9 @@ Download the repository and open index.html in a modern browser. Keep the HTML f
 
 The site code, interface, prompts, and written materials were created independently for Party Arcade, drawing inspiration from general party-game formats. No third-party game code, artwork, logos, branding, or proprietary prompt collections are intentionally reproduced. The project is not affiliated with any third-party game or publisher.
 
-© 2026 Party Arcade.
+Original background music and sound effects are procedurally synthesized for this project in the browser; no third-party songs or audio recordings are included.
+
+© 2026 Party Arcade. Original code, design, game content, writing, and original audio are protected to the extent allowed by law.
 
 ## Related sites
 
