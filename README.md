@@ -27,3 +27,12 @@ Download the repository and open index.html in a modern browser. Keep the HTML f
 The site code, interface, prompts, and written materials were created independently for Party Arcade, drawing inspiration from general party-game formats. No third-party game code, artwork, logos, branding, or proprietary prompt collections are intentionally reproduced. The project is not affiliated with any third-party game or publisher.
 
 © 2026 Party Arcade.
+
+## Related sites
+
+- **Solo Arcade:** https://germankeiv.github.io/single-player-games/
+- **Party Game Sets showcase:** https://germankeiv.github.io/single-player-games/party-sets.html
+
+## Support
+
+Email: germankeiv@gmail.com
